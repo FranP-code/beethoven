@@ -32,28 +32,34 @@ Run the CLI directly:
 node dist/cli.js --help
 ```
 
+Note: `cd` and `exec` need shell integration. Calling `node dist/cli.js cd ...` or
+`node dist/cli.js exec ...` only prints sentinels and cannot change your parent shell.
+
 ### System install helper
 
 `install.sh` performs:
 
 1. Node.js and pnpm checks
-2. `pnpm install && pnpm run build`
-3. Symlink to `/usr/local/bin/bethooven`
-4. Shell integration function output for sentinel handling
+2. `pnpm install --config.confirmModulesPurge=false && pnpm run build` (non-interactive for repeat debug runs)
+3. Symlink to `/usr/local/bin/bethooven` (reuses existing link when already current)
+4. Writes shell wrapper to `~/.bethooven/shell.zsh`
+5. Upserts a managed source block in `~/.zshrc` (safe to rerun without duplicates)
 
 ```bash
 ./install.sh
 ```
 
+The script is idempotent and intended for repeat debug runs after local changes.
+
 ## Shell integration (`cd` and `exec`)
 
-`bethooven cd` and `bethooven exec` emit sentinel lines. Add this function to your shell profile (for example `~/.zshrc`) so those commands behave like native shell actions:
+`bethooven cd` and `bethooven exec` emit sentinel lines. `install.sh` now installs the wrapper automatically, but if you prefer manual setup this is the function content:
 
 ```bash
 bethooven() {
-  local output status
+  local output exit_code
   output="$(command bethooven "$@")"
-  status=$?
+  exit_code=$?
 
   if [[ "$output" == __bethooven_cd:* ]]; then
     local target="${output#__bethooven_cd:}"
@@ -81,7 +87,7 @@ bethooven() {
     print -r -- "$output"
   fi
 
-  return $status
+  return $exit_code
 }
 ```
 
