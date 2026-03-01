@@ -1,6 +1,7 @@
 import type { Command } from 'commander';
 
 import { registerCdCommand } from './cd.js';
+import { registerDiffCommand } from './diff.js';
 import { registerExecCommand } from './exec.js';
 import { registerListCommand } from './list.js';
 import { registerOpenCommand } from './open.js';
@@ -12,4 +13,5 @@ export function registerCommands(program: Command): void {
   registerCdCommand(program);
   registerExecCommand(program);
   registerOpenCommand(program);
+  registerDiffCommand(program);
 }

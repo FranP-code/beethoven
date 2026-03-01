@@ -16,7 +16,7 @@ Full specification: see AGENTS.md
 - [x] 10. `feat: implement list command` -- src/commands/list.ts (with cli-table3 formatted output, ls alias)
 - [x] 11. `feat: implement cd and exec commands` -- src/commands/cd.ts, src/commands/exec.ts, sentinel protocol, passthrough args for exec
 - [x] 12. `feat: implement open command` -- src/commands/open.ts (spawn editor, --editor flag)
-- [ ] 13. `feat: implement diff command` -- src/commands/diff.ts (three-way diff: committed, staged, unstaged)
+- [x] 13. `feat: implement diff command` -- src/commands/diff.ts (three-way diff: committed, staged, unstaged)
 - [ ] 14. `feat: implement patch command` -- src/commands/patch.ts (auto-commit, generate diff, apply to source, --dry-run)
 - [ ] 15. `feat: implement push command` -- src/commands/push.ts (push -u origin branch)
 - [ ] 16. `feat: implement rm and cleanup commands` -- src/commands/rm.ts, src/commands/cleanup.ts, inquirer confirmations, --force flag
