@@ -8,7 +8,7 @@ Full specification: see AGENTS.md
 - [x] 2. `feat: add core type definitions and constants` -- src/lib/types.ts (WorkspaceMeta interface, arg types), src/lib/constants.ts (WORKSPACES_DIR, sentinels, DEFAULT_IGNORE_PATTERNS, default editor)
 - [x] 3. `feat: add error handling utilities` -- src/lib/errors.ts (BeethovenError class, exitWithError helper)
 - [x] 4. `feat: add id generation and filesystem helpers` -- src/lib/id.ts (shortId), src/lib/fs-utils.ts (ensureWorkspacesDir, dirSize, humanSize)
-- [ ] 5. `feat: add git wrapper functions` -- src/lib/git.ts (runGit, getCurrentRef, getCurrentBranch)
+- [x] 5. `feat: add git wrapper functions` -- src/lib/git.ts (runGit, getCurrentRef, getCurrentBranch)
 - [ ] 6. `feat: add ignore pattern loading with .beethovenignore support` -- src/lib/ignore.ts (loadIgnorePatterns, merges defaults + .beethovenignore)
 - [ ] 7. `feat: add workspace copy with rsync and cp -r fallback` -- src/lib/copy.ts (copyDir with rsync --exclude, fallback logic)
 - [ ] 8. `feat: add workspace metadata and resolution logic` -- src/lib/workspace.ts (readMeta, writeMeta, listWorkspaces, resolveWorkspace, nextAlias)
