@@ -10,7 +10,7 @@ Full specification: see AGENTS.md
 - [x] 4. `feat: add id generation and filesystem helpers` -- src/lib/id.ts (shortId), src/lib/fs-utils.ts (ensureWorkspacesDir, dirSize, humanSize)
 - [x] 5. `feat: add git wrapper functions` -- src/lib/git.ts (runGit, getCurrentRef, getCurrentBranch)
 - [x] 6. `feat: add ignore pattern loading with .beethovenignore support` -- src/lib/ignore.ts (loadIgnorePatterns, merges defaults + .beethovenignore)
-- [ ] 7. `feat: add workspace copy with rsync and cp -r fallback` -- src/lib/copy.ts (copyDir with rsync --exclude, fallback logic)
+- [x] 7. `feat: add workspace copy with rsync and cp -r fallback` -- src/lib/copy.ts (copyDir with rsync --exclude, fallback logic)
 - [ ] 8. `feat: add workspace metadata and resolution logic` -- src/lib/workspace.ts (readMeta, writeMeta, listWorkspaces, resolveWorkspace, nextAlias)
 - [ ] 9. `feat: implement spawn command` -- src/commands/spawn.ts, wire into src/cli.ts via src/commands/index.ts, full flow: copy, git ops, metadata, exclude file, rollback on failure
 - [ ] 10. `feat: implement list command` -- src/commands/list.ts (with cli-table3 formatted output, ls alias)
