@@ -20,7 +20,7 @@ Full specification: see AGENTS.md
 - [x] 14. `feat: implement patch command` -- src/commands/patch.ts (auto-commit, generate diff, apply to source, --dry-run)
 - [x] 15. `feat: implement push command` -- src/commands/push.ts (push -u origin branch)
 - [x] 16. `feat: implement rm and cleanup commands` -- src/commands/rm.ts, src/commands/cleanup.ts, inquirer confirmations, --force flag
-- [ ] 17. `feat: add styled help output and CLI entrypoint polish` -- custom help text with usage examples, chalk formatting, exit code 0 for help, 1 for no command
+- [x] 17. `feat: add styled help output and CLI entrypoint polish` -- custom help text with usage examples, chalk formatting, exit code 0 for help, 1 for no command
 - [ ] 18. `feat: add build script and install.sh` -- pnpm build config in package.json scripts, install.sh with node/pnpm check, build, symlink, shell integration output
 - [ ] 19. `docs: add README with usage, installation, and architecture overview`
 - [ ] 20. `ci: add github action to build and publish to npm registry` -- .github/workflows/publish.yml, triggered on version tags (v\*), runs pnpm install + pnpm run build, publishes to npm with NPM_TOKEN secret. Ensure package.json has `"name": "bethooven"`, `"bin": { "bethooven": "./dist/cli.js" }`, `"files": ["dist"]`. Shebang `#!/usr/bin/env node`. Package must work with both `npx bethooven` and `npm i -g bethooven`.
