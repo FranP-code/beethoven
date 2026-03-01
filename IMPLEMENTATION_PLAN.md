@@ -14,7 +14,7 @@ Full specification: see AGENTS.md
 - [x] 8. `feat: add workspace metadata and resolution logic` -- src/lib/workspace.ts (readMeta, writeMeta, listWorkspaces, resolveWorkspace, nextAlias)
 - [x] 9. `feat: implement spawn command` -- src/commands/spawn.ts, wire into src/cli.ts via src/commands/index.ts, full flow: copy, git ops, metadata, exclude file, rollback on failure
 - [x] 10. `feat: implement list command` -- src/commands/list.ts (with cli-table3 formatted output, ls alias)
-- [ ] 11. `feat: implement cd and exec commands` -- src/commands/cd.ts, src/commands/exec.ts, sentinel protocol, passthrough args for exec
+- [x] 11. `feat: implement cd and exec commands` -- src/commands/cd.ts, src/commands/exec.ts, sentinel protocol, passthrough args for exec
 - [ ] 12. `feat: implement open command` -- src/commands/open.ts (spawn editor, --editor flag)
 - [ ] 13. `feat: implement diff command` -- src/commands/diff.ts (three-way diff: committed, staged, unstaged)
 - [ ] 14. `feat: implement patch command` -- src/commands/patch.ts (auto-commit, generate diff, apply to source, --dry-run)
