@@ -6,6 +6,7 @@ import { registerExecCommand } from './exec.js';
 import { registerListCommand } from './list.js';
 import { registerOpenCommand } from './open.js';
 import { registerPatchCommand } from './patch.js';
+import { registerPushCommand } from './push.js';
 import { registerSpawnCommand } from './spawn.js';
 
 export function registerCommands(program: Command): void {
@@ -16,4 +17,5 @@ export function registerCommands(program: Command): void {
   registerOpenCommand(program);
   registerDiffCommand(program);
   registerPatchCommand(program);
+  registerPushCommand(program);
 }
