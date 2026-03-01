@@ -4,7 +4,7 @@ Full specification: see AGENTS.md
 
 ## Tasks
 
-- [ ] 1. `feat: initialize project with pnpm and typescript config` -- pnpm init, package.json, tsconfig.json, tsup.config.ts, .gitignore, install all deps (commander chalk ora inquirer cli-table3 tsup typescript @types/node @types/inquirer), empty src/cli.ts with shebang and placeholder, must run: pnpm run build && node dist/cli.js
+- [x] 1. `feat: initialize project with pnpm and typescript config` -- pnpm init, package.json, tsconfig.json, tsup.config.ts, .gitignore, install all deps (commander chalk ora inquirer cli-table3 tsup typescript @types/node @types/inquirer), empty src/cli.ts with shebang and placeholder, must run: pnpm run build && node dist/cli.js
 - [ ] 2. `feat: add core type definitions and constants` -- src/lib/types.ts (WorkspaceMeta interface, arg types), src/lib/constants.ts (WORKSPACES_DIR, sentinels, DEFAULT_IGNORE_PATTERNS, default editor)
 - [ ] 3. `feat: add error handling utilities` -- src/lib/errors.ts (BeethovenError class, exitWithError helper)
 - [ ] 4. `feat: add id generation and filesystem helpers` -- src/lib/id.ts (shortId), src/lib/fs-utils.ts (ensureWorkspacesDir, dirSize, humanSize)
